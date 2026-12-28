@@ -18,8 +18,9 @@ Then open `http://localhost:8000`.
 ```js
 const PROJECTS = [
   {
-    title: "My Project",
-    image: "assets/projects/my-project.webp",
+    title: "example.com",
+    description: "Short description of the project.",
+    image: "assets/projects/my-project.jpg",
     url: "https://example.com",
   },
 ];
