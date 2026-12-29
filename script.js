@@ -4,7 +4,7 @@ const PROJECTS = [
   {
     title: "rodrigopaglieri.art",
     description:
-      "Radionómada — a multi-edition artistic performance powered by a mobile helper app, interactive web map, live radio transmission, and real-time GPS tracking across a 30-day cross-country walk.",
+      "Radionómada is a multi-edition artistic performance powered by a mobile helper app, interactive web map, live radio transmission, and real-time GPS tracking across a 30-day cross-country walk.",
     image: "assets/projects/radionomada.jpg",
     url: "https://rodrigopaglieri.art/radionomada.html",
   },
