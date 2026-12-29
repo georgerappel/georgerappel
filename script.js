@@ -22,6 +22,13 @@ const PROJECTS = [
     image: "assets/projects/forsaleveiculos.jpg",
     url: "https://forsaleveiculos.com.br",
   },
+  {
+    title: "AnestWork",
+    description:
+      "Flutter mobile app for anesthesiologists in Brazil, automating complex procedure fee calculations from standard medical tables alongside patient registration, calendars, and consent terms. Available on the App Store and Play Store.",
+    image: "assets/projects/anestwork.jpg",
+    url: "https://apps.apple.com/br/app/anestwork/id1573212871",
+  },
 ];
 
 const ARROW_SVG = `<svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
