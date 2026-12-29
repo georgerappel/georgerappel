@@ -19,8 +19,7 @@ const PROJECTS = [
     title: "forsaleveiculos.com.br",
     description:
       "An e-commerce-styled website for a car dealership, featuring detailed vehicle listings and integration with FIPE pricing tools.",
-    image: "",
-    placeholderIcon: "car",
+    image: "assets/projects/forsaleveiculos.jpg",
     url: "https://forsaleveiculos.com.br",
   },
 ];
