@@ -389,7 +389,7 @@ main.container {
   margin: 0;
 }
 
-/* Certifications & Languages */
+/* Certifications */
 .certifications {
   margin-top: 3.5rem;
   margin-bottom: 0;
@@ -453,42 +453,6 @@ main.container {
   font-size: 0.74rem;
   color: var(--pico-muted-color);
   line-height: 1.2;
-}
-
-.languages-bar {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-top: 0.9rem;
-  padding: 0.85rem 1.05rem;
-  border-radius: 0.85rem;
-  border: 1px solid var(--border-subtle);
-  background: var(--surface-subtle);
-  font-size: 0.9rem;
-  color: var(--pico-muted-color);
-}
-
-.languages-icon {
-  width: 1.15rem;
-  height: 1.15rem;
-  flex-shrink: 0;
-  color: var(--pico-muted-color);
-}
-
-.languages-list {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45rem;
-}
-
-.languages-list strong {
-  color: var(--pico-color);
-  font-weight: 600;
-}
-
-.languages-sep {
-  opacity: 0.6;
 }
 
 /* Footer */
