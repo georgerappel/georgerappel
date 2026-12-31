@@ -139,6 +139,28 @@ main.container {
   color: var(--pico-muted-color);
 }
 
+.highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.highlights li {
+  margin: 0;
+  padding: 0.28rem 0.72rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.4;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-subtle);
+  color: var(--pico-muted-color);
+  list-style: none;
+}
+
 .bio {
   margin-bottom: 2rem;
   max-width: 62ch;
@@ -367,6 +389,108 @@ main.container {
   margin: 0;
 }
 
+/* Certifications & Languages */
+.certifications {
+  margin-top: 3.5rem;
+  margin-bottom: 0;
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.65rem;
+  padding: 1.15rem 0.75rem 1rem;
+  border-radius: 0.85rem;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-subtle);
+  color: var(--pico-color);
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cert-card:hover,
+.cert-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--pico-primary);
+  box-shadow: 0 10px 24px -16px rgba(0, 0, 0, 0.35);
+  text-decoration: none;
+}
+
+.cert-badge {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.cert-card:hover .cert-badge {
+  transform: scale(1.04);
+}
+
+.cert-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cert-name {
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--pico-color);
+}
+
+.cert-level {
+  font-size: 0.74rem;
+  color: var(--pico-muted-color);
+  line-height: 1.2;
+}
+
+.languages-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+  padding: 0.85rem 1.05rem;
+  border-radius: 0.85rem;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-subtle);
+  font-size: 0.9rem;
+  color: var(--pico-muted-color);
+}
+
+.languages-icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex-shrink: 0;
+  color: var(--pico-muted-color);
+}
+
+.languages-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.languages-list strong {
+  color: var(--pico-color);
+  font-weight: 600;
+}
+
+.languages-sep {
+  opacity: 0.6;
+}
+
 /* Footer */
 .site-footer {
   padding-block: 1.25rem 2rem;
@@ -375,6 +499,12 @@ main.container {
 }
 
 /* Responsive adjustments */
+@media (max-width: 680px) {
+  .cert-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 600px) {
   .social-links,
   .portfolio-grid {
